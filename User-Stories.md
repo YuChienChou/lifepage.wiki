@@ -101,7 +101,7 @@
     * I can click "Edit" to make permanent changes to comments I have posted.
       * So that I can fix any errors I make in my comments.
 
-### Deleting post
+### Deleting comments
 
 * As a logged in user, I want to be able to delete my comment by clicking a Delete button associated with the comment.
   * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/posts` pages:
