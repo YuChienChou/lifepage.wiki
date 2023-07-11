@@ -25,11 +25,6 @@
 `DELETE /api/auth/`
 * Logs out a user
 
-### users
-`GET /api/user/:userId`
-*Returns the information for the user 
-
-
 ### posts
 `GET /api/posts/`
 * Returns the information for all posts
