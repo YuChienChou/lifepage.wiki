@@ -29,13 +29,13 @@
 `GET /api/posts/`
 * Returns the information for all posts
 
-`POST /api/post/`
+`POST /api/posts/`
 * Creates a new post
 
-`GET /api/post/:id`
+`GET /api/posts/:postId`
 * Returns the information for one post
 
-`DELETE /api/post/:id`
+`DELETE /api/posts/:postId`
 * Deletes a post
 
 ### Comments
@@ -43,7 +43,7 @@
 * Returns the information for one comment
 
 `POST /api/users/:userId/comments`
-* Create a new comment
+* Creates a new comment
 
 `PUT /api/users/:userId/comments/:commentId`
 * Edits a comment
