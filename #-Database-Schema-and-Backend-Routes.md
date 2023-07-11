@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema
-![Database Schema](image.png)
+![image](https://github.com/YuChienChou/lifepage/assets/108157183/9de81cf0-2c60-465e-adfa-88a9ca7f9a62)
 
 ## Backend Routes
 
