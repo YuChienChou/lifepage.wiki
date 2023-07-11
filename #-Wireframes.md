@@ -15,7 +15,7 @@
 
 
 ## Home feed
-![image](https://github.com/YuChienChou/lifepage/assets/108157183/35f510dc-1e0d-4c9d-80fb-c7fedb2ff041)
+![image](https://github.com/YuChienChou/lifepage/assets/108157183/302e8378-da86-4758-8bd9-defba44b5002)
 
 
 ## User Profile Page
