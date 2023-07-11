@@ -1,6 +1,6 @@
 lifepage, a social media app, is a website for users to share pictures/videos/thoughts, see other users posts, and interact with the community by posting and commenting.
 
-## New account creation, log in, log out, and guest/demo login
+## 0. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site.
 * Users can't use certain features without logging in (like posting and commenting).
