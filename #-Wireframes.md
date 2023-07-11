@@ -21,10 +21,13 @@
 ## User Profile Page
 ![image](https://github.com/YuChienChou/lifepage/assets/108157183/94ed4dae-1e53-486d-990c-6d17df269527)
 
+
 ## Create Post modal 
 ![image](https://github.com/YuChienChou/lifepage/assets/108157183/075dae4a-8401-42bd-b9fe-d9882da13dbc)
 
+
 ## Edit/Delete on Post Modal
+![image](https://github.com/YuChienChou/lifepage/assets/108157183/08b0514f-6cc0-4ac9-bba4-0d2f52bca75f)
 
 
 ## Create comments 
