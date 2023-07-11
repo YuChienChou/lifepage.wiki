@@ -1,8 +1,8 @@
 ## Styling Choices
 - Font Family: Segoe UI Historic, Segoe UI, Helvetica, Arial, sans-serif;
 - Buttons
-   - Font Color: #32a852
-   - Background Color: #edf0ee
+   - Font Color: black;
+   - Background Color: #969793
 - Login/Sign Up Form
    - Background Color: #fff
 
