@@ -50,10 +50,3 @@
 
 `DELETE /api/comments/:id`
 * Deletes a comment
-
-### Images
-`POST /api/posts/:postId/images/`
-* Creates a new image for one post
-
-`DELETE /api/images/:id`
-* Deletes an image
