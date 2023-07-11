@@ -1,4 +1,4 @@
-lifepage, a social media app, is a website for users to share pictures/videos/posts, see other users posts, and interact with the community by posting and commenting.
+lifepage, a social media app, is a website for users to share pictures/videos/thoughts, see other users posts, and interact with the community by posting and commenting.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
